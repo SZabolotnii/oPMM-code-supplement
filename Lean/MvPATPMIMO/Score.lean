@@ -4,7 +4,7 @@ namespace MvPATPMIMO
 
 /-- Operational alpha range used by the implementation: 0.3 <= alpha <= 3.0.
 We store tenths so the statement stays exact in Lean's rational-free core. -/
-def AlphaTenth := Nat
+abbrev AlphaTenth := Nat
 
 def alphaInRange (a : AlphaTenth) : Prop :=
   3 <= a ∧ a <= 30
