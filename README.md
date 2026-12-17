@@ -1,5 +1,7 @@
 # MV-PATP-MIMO Code Supplement
 
+[![Lean](https://github.com/SZabolotnii/oPMM-code-supplement/actions/workflows/lean.yml/badge.svg)](https://github.com/SZabolotnii/oPMM-code-supplement/actions/workflows/lean.yml)
+
 This directory is the public code supplement for the manuscript:
 
 **Robust MIMO Channel Identification under Matrix-Variate Heavy-Tailed Noise via
