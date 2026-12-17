@@ -1,0 +1,13 @@
+name: Lean
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  lean:
+    uses: SZabolotnii/lean-ci/.github/workflows/lean.yml@v1
+    with:
+      roots: "MvPATPMIMO"
